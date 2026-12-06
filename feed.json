@@ -1,7 +1,18 @@
 {
   "product": "backupflex",
-  "generated_at": "2026-12-06T11:46:51Z",
+  "generated_at": "2026-12-06T11:57:34Z",
   "releases": [
+    {
+      "version": "0.9.0+build.140",
+      "commit": "de7c8a9",
+      "created_at": "2026-12-06T11:57:29Z",
+      "os": "windows",
+      "arch": "amd64",
+      "file": "pacotes/backupflex-0.9.0_build.140-windows-amd64.bfpkg",
+      "sha256": "eb933cc916ad7527f96bcb59667b83c6e760925030fc8e0233d78d7d949ff6a5",
+      "size": 9927472,
+      "notes": "## 0.9.0+build.140\n\n### Corrigido\n- Atualização pela base (teste de 06/12, build.135 → 136): a instalação funcionou, mas a tela parou em \"pronta para instalar\" e só mostrou o resultado depois do F5; clicar de novo em Atualizar dava \"dados inválidos\". Causas e correções:\n  - entre o fim do download e o início da instalação o servidor passava por um instante \"parado\", e a tela parava de acompanhar; agora vai direto do download para a instalação, e a tela continua acompanhando por 20 s depois de cada ação;\n  - mensagem clara quando o pacote já está sendo instalado (\"acompanhe nesta tela\") ou já foi instalado;\n  - o pacote baixado mostrava as novidades do arquivo do pacote (histórico inteiro); agora mostra as do índice (só o que mudou);\n  - depois de reiniciar, a primeira consulta à base sai em 20 s (antes 2 min, e a tela mostrava \"Ainda não consultou\").\n- Atualização automática: o servidor recusava o índice publicado (\"caminho de pacote inválido\") porque o nome do pacote tem \"+\" (`0.9.0+build.136`), caractere que a conferência de nomes não aceitava; o teste automático usava um nome sem \"+\". Agora o `bflex-release publish` grava os pacotes com \"_\" no lugar do \"+\" (e renomeia os já publicados), e o servidor aceita os dois. Visto no teste de 06/12 com a build.135.\n\n### Melhorado\n- Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem \"assinado pelo ProntoBackup\" (antes \"pela 2flex\"), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6)."
+    },
     {
       "version": "0.9.0+build.136",
       "commit": "7b81eea",

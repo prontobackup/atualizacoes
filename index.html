@@ -5,6 +5,18 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 .meta{color:#4a5d70;font-size:.9rem}a{color:#007F78}</style></head><body>
 <h1>ProntoBackup: versões publicadas</h1>
 <p class="meta">O servidor de cada cliente consulta esta página uma vez por dia e avisa no painel quando há versão nova. Os pacotes são assinados pelo ProntoBackup; um pacote alterado é recusado.</p>
+<article><h2>0.9.0+build.140</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:57 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.140-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>eb933cc916ad7527f96bcb59667b83c6e760925030fc8e0233d78d7d949ff6a5</code></p><pre>## 0.9.0+build.140
+
+### Corrigido
+- Atualização pela base (teste de 06/12, build.135 → 136): a instalação funcionou, mas a tela parou em &#34;pronta para instalar&#34; e só mostrou o resultado depois do F5; clicar de novo em Atualizar dava &#34;dados inválidos&#34;. Causas e correções:
+  - entre o fim do download e o início da instalação o servidor passava por um instante &#34;parado&#34;, e a tela parava de acompanhar; agora vai direto do download para a instalação, e a tela continua acompanhando por 20 s depois de cada ação;
+  - mensagem clara quando o pacote já está sendo instalado (&#34;acompanhe nesta tela&#34;) ou já foi instalado;
+  - o pacote baixado mostrava as novidades do arquivo do pacote (histórico inteiro); agora mostra as do índice (só o que mudou);
+  - depois de reiniciar, a primeira consulta à base sai em 20 s (antes 2 min, e a tela mostrava &#34;Ainda não consultou&#34;).
+- Atualização automática: o servidor recusava o índice publicado (&#34;caminho de pacote inválido&#34;) porque o nome do pacote tem &#34;+&#34; (`0.9.0+build.136`), caractere que a conferência de nomes não aceitava; o teste automático usava um nome sem &#34;+&#34;. Agora o `bflex-release publish` grava os pacotes com &#34;_&#34; no lugar do &#34;+&#34; (e renomeia os já publicados), e o servidor aceita os dois. Visto no teste de 06/12 com a build.135.
+
+### Melhorado
+- Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem &#34;assinado pelo ProntoBackup&#34; (antes &#34;pela 2flex&#34;), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6).</pre></article>
 <article><h2>0.9.0+build.136</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:32 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.136-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>cc6b5fd051c20488eebc3bf316a3777b472c3cc9b8443004f6c3af4bcd237c97</code></p><pre>## 0.9.0+build.136
 
 ### Criado
@@ -164,4 +176,4 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 - **Usuários, Situação e Duplo fator com ícones:** Situação: verde (ativo), chave amarela (senha temporária), cadeado vermelho (bloqueado, com a data no tooltip) e cinza (desativado). Duplo fator: escudo verde (ativado), escudo amarelo (pendente, obrigatório) e escudo cortado cinza (não ativado). Nome no tooltip, lido por leitores de tela, e legenda embaixo da tabela.
 - **Máquinas, janela &#34;VMs do host&#34;:** o ícone &#34;Ver VMs&#34; abre uma janela por cima da tela com o host clicado (versão, licença e conexão numa linha no topo; a impressão digital do certificado aparece ao passar o mouse) e uma aba para cada VM desse host, com o estado e &#34;atenção&#34; quando há algo a revisar. Clicar numa VM (ou usar as setas ← →) mostra o estado e o VMware Tools, os discos, os pontos de atenção e o botão &#34;Testar snapshot&#34;, com o resultado do teste logo abaixo. Esc ou ✕ fecham e devolvem o foco ao ícone; ↻ lê o host de novo sem perder a VM escolhida.
 - **Capacidade dos destinos** (antes &#34;Espaço em disco dos destinos&#34;, só na tela Repositórios; a Visão geral continua com a tabela compacta): um card por destino com o nível do servidor (Normal, Atenção, Alerta, Crítico) com ícone e o motivo (uso do volume ou previsão), &#34;% do volume em uso&#34;, barra com a cor pelo uso, Em uso / Disponível (em destaque) / Capacidade total, e a faixa com previsão de esgotamento (estimativa), crescimento médio com o gráfico dos dias medidos e a hora da última medição. A tela mostra à parte a hora em que consultou os dados. Destino sem medição, tipo sem suporte (S3/REST/SFTP), leitura que falhou (com os valores da última medição) e crescimento zero ou negativo têm mensagem própria; nada aparece como zero. &#34;Atualizar agora&#34; mantém os valores na tela e avisa se a medição falhar. Regras de nível, previsão e e-mail iguais, explicadas em &#34;Como funciona&#34; (com o e-mail ligado ou desligado para quem pode ver a configuração).</pre></article>
-<p class="meta">Índice gerado em 06/12/2026 08:46.</p></body></html>
+<p class="meta">Índice gerado em 06/12/2026 08:57.</p></body></html>
