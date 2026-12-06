@@ -5,6 +5,14 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 .meta{color:#4a5d70;font-size:.9rem}a{color:#007F78}</style></head><body>
 <h1>ProntoBackup: versões publicadas</h1>
 <p class="meta">O servidor de cada cliente consulta esta página uma vez por dia e avisa no painel quando há versão nova. Os pacotes são assinados pelo ProntoBackup; um pacote alterado é recusado.</p>
+<article><h2>0.9.0+build.148</h2><p class="meta">linux/amd64 · publicado em 06/12/2026 10:41 · 6.9 MB · <a href="pacotes/backupflex-0.9.0_build.148-linux-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>607bde31b64cd083adb01782a6bc77da3b7402efaf1f6382245217bacf2e00ec</code></p><pre>## 0.9.0+build.148
+
+### Corrigido
+- **Atualização: a mesma versão podia ser instalada duas vezes (visto em 06/12, 142 → 147 → 147).** No Windows, o pacote baixado não era apagado depois da instalação quando a tela estava lendo as novidades dele no mesmo instante (arquivo aberto); a versão nova subia, achava o pacote e o oferecia como &#34;pronta para instalar&#34;. Agora: a exclusão tenta de novo por alguns segundos; ao subir, um pacote de versão igual ou mais antiga que a instalada é descartado; e o botão Atualizar recusa reinstalar a mesma versão. Enquanto o Atualizador confere a versão que acabou de subir, a tela diz &#34;Versão N no ar: conferindo se ela responde normalmente…&#34; (antes repetia &#34;Instalando&#34;). Ao terminar, a página recarrega sozinha para usar o painel da versão nova (antes ficava com as telas e o logo da versão anterior até um F5).</pre></article>
+<article><h2>0.9.0+build.148</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 10:40 · 9.6 MB · <a href="pacotes/backupflex-0.9.0_build.148-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>9f514494abcddef2d090c07bc993c216dd55228a800a175cc4d4100a43560a7e</code></p><pre>## 0.9.0+build.148
+
+### Corrigido
+- **Atualização: a mesma versão podia ser instalada duas vezes (visto em 06/12, 142 → 147 → 147).** No Windows, o pacote baixado não era apagado depois da instalação quando a tela estava lendo as novidades dele no mesmo instante (arquivo aberto); a versão nova subia, achava o pacote e o oferecia como &#34;pronta para instalar&#34;. Agora: a exclusão tenta de novo por alguns segundos; ao subir, um pacote de versão igual ou mais antiga que a instalada é descartado; e o botão Atualizar recusa reinstalar a mesma versão. Enquanto o Atualizador confere a versão que acabou de subir, a tela diz &#34;Versão N no ar: conferindo se ela responde normalmente…&#34; (antes repetia &#34;Instalando&#34;). Ao terminar, a página recarrega sozinha para usar o painel da versão nova (antes ficava com as telas e o logo da versão anterior até um F5).</pre></article>
 <article><h2>0.9.0+build.147</h2><p class="meta">linux/amd64 · publicado em 06/12/2026 10:23 · 6.9 MB · <a href="pacotes/backupflex-0.9.0_build.147-linux-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>00d7b6695c2f67751ee0b0ed1524c76a0c9fd398364100e327088cd694ecc074</code></p><pre>## 0.9.0+build.147
 
 ### Criado
@@ -215,8 +223,4 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 
 ### Melhorado
 - Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem &#34;assinado pelo ProntoBackup&#34; (antes &#34;pela 2flex&#34;), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6).</pre></article>
-<article><h2>0.9.0+build.136</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:32 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.136-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>cc6b5fd051c20488eebc3bf316a3777b472c3cc9b8443004f6c3af4bcd237c97</code></p><pre>## 0.9.0+build.136
-
-### Criado
-  - **Novidades por versão:** cada versão publicada leva só o que mudou desde a anterior publicada (o CHANGELOG acumula tudo em &#34;[Não publicado]&#34;); o painel mostra as novidades de todas as versões que o servidor ainda não tem, da mais nova para a mais antiga. Visto na primeira publicação (06/12): a build.134 saiu com o histórico inteiro.</pre></article>
-<p class="meta">Índice gerado em 06/12/2026 10:23.</p></body></html>
+<p class="meta">Índice gerado em 06/12/2026 10:42.</p></body></html>
