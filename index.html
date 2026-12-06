@@ -5,32 +5,13 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 .meta{color:#4a5d70;font-size:.9rem}a{color:#007F78}</style></head><body>
 <h1>ProntoBackup: versões publicadas</h1>
 <p class="meta">O servidor de cada cliente consulta esta página uma vez por dia e avisa no painel quando há versão nova. Os pacotes são assinados pelo ProntoBackup; um pacote alterado é recusado.</p>
-<article><h2>0.9.0+build.142</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 09:26 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.142-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>af42aa29edfa1ced04e95506b4d78fc31882247255fc731163b18fd34e7c53d6</code></p><pre>## 0.9.0+build.142
-
-### Corrigido
-- Novidades da atualização: versão publicada sem mudança nas novidades (ex.: commit de teste) aparecia como um título vazio (&#34;## 0.9.0+build.141&#34;); agora fica de fora da lista.</pre></article>
-<article><h2>0.9.0+build.141</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 09:06 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.141-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>06a77f4000bbb13503c41f3a4f35d8ffc10f99a0eae64820eb56d1b62ddf5581</code></p><pre></pre></article>
-<article><h2>0.9.0+build.140</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:57 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.140-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>eb933cc916ad7527f96bcb59667b83c6e760925030fc8e0233d78d7d949ff6a5</code></p><pre>## 0.9.0+build.140
-
-### Corrigido
-- Atualização pela base (teste de 06/12, build.135 → 136): a instalação funcionou, mas a tela parou em &#34;pronta para instalar&#34; e só mostrou o resultado depois do F5; clicar de novo em Atualizar dava &#34;dados inválidos&#34;. Causas e correções:
-  - entre o fim do download e o início da instalação o servidor passava por um instante &#34;parado&#34;, e a tela parava de acompanhar; agora vai direto do download para a instalação, e a tela continua acompanhando por 20 s depois de cada ação;
-  - mensagem clara quando o pacote já está sendo instalado (&#34;acompanhe nesta tela&#34;) ou já foi instalado;
-  - o pacote baixado mostrava as novidades do arquivo do pacote (histórico inteiro); agora mostra as do índice (só o que mudou);
-  - depois de reiniciar, a primeira consulta à base sai em 20 s (antes 2 min, e a tela mostrava &#34;Ainda não consultou&#34;).
-- Atualização automática: o servidor recusava o índice publicado (&#34;caminho de pacote inválido&#34;) porque o nome do pacote tem &#34;+&#34; (`0.9.0+build.136`), caractere que a conferência de nomes não aceitava; o teste automático usava um nome sem &#34;+&#34;. Agora o `bflex-release publish` grava os pacotes com &#34;_&#34; no lugar do &#34;+&#34; (e renomeia os já publicados), e o servidor aceita os dois. Visto no teste de 06/12 com a build.135.
-
-### Melhorado
-- Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem &#34;assinado pelo ProntoBackup&#34; (antes &#34;pela 2flex&#34;), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6).</pre></article>
-<article><h2>0.9.0+build.136</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:32 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.136-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>cc6b5fd051c20488eebc3bf316a3777b472c3cc9b8443004f6c3af4bcd237c97</code></p><pre>## 0.9.0+build.136
-
-### Criado
-  - **Novidades por versão:** cada versão publicada leva só o que mudou desde a anterior publicada (o CHANGELOG acumula tudo em &#34;[Não publicado]&#34;); o painel mostra as novidades de todas as versões que o servidor ainda não tem, da mais nova para a mais antiga. Visto na primeira publicação (06/12): a build.134 saiu com o histórico inteiro.</pre></article>
-<article><h2>0.9.0+build.134</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 07:37 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.134-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>9035e37ab293b1cdd4171df215d9916f17fedbe7ca90835ff362d6a0b2b3a9db</code></p><pre>## 0.9.0+build.134
+<article><h2>0.9.0+build.147</h2><p class="meta">linux/amd64 · publicado em 06/12/2026 10:23 · 6.9 MB · <a href="pacotes/backupflex-0.9.0_build.147-linux-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>00d7b6695c2f67751ee0b0ed1524c76a0c9fd398364100e327088cd694ecc074</code></p><pre>## 0.9.0+build.147
 
 ### Criado
 - **Atualização automática a partir da base da 2flex (K8e, D-098):** o servidor consulta uma vez por dia (e em &#34;Verificar agora&#34;) o índice de versões publicado em `https://atualizacoes.prontobackup.com.br/`. Achando versão nova, avisa no sino, na tela **Configurações › Atualização** (com as novidades) e por e-mail; o administrador escolhe **Atualizar** (baixa, confere e instala) ou **Só baixar**.
   - O índice é **assinado** com a chave de publicação; índice de outra chave ou mais antigo que o último visto é recusado, e o pacote baixado precisa bater com o SHA-256 do índice antes de ser aberto. A instalação segue o caminho já validado (assinatura conferida de novo pelo Atualizador, volta automática).
+  - **Novidades por versão:** cada versão publicada leva só o que mudou desde a anterior publicada (o CHANGELOG acumula tudo em &#34;[Não publicado]&#34;); o painel mostra as novidades de todas as versões que o servidor ainda não tem, da mais nova para a mais antiga. Visto na primeira publicação (06/12): a build.134 saiu com o histórico inteiro.
+  - **Validado em 06/12** no serviço de teste (porta 8480) com o índice publicado em `prontobackup.github.io/atualizacoes`: 135 → 136, 136 → 141 e 141 → 142 baixadas e instaladas pela base; na última, a tela acompanhou sozinha do download ao &#34;Atualizado para 0.9.0+build.142&#34; (cerca de 40 s), sem F5.
   - A consulta não envia nenhum dado do cliente. Rede isolada: `-update-url off` (ou outro endereço); o envio manual de pacote continua em &#34;Enviar pacote manualmente&#34;.
   - `bflex-release publish` copia os pacotes para o repositório de atualizações, guarda as 5 últimas versões de cada sistema e gera o índice assinado e uma página simples com as versões e as notas (base da página de downloads do site).
 - **Atualização pelo painel (kit de campo K8, D-096):** em **Configurações › Atualização**, o administrador envia o pacote `.bfpkg` recebido da 2flex, lê as novidades e clica em **Atualizar**.
@@ -79,6 +60,14 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
   - Gerar e baixar ficam na auditoria. Só para quem tem a permissão de configurações.
 
 ### Corrigido
+- Aba Atualização: o aviso &#34;O serviço ProntoBackup Atualizador não está rodando&#34; saía quebrado em colunas (visto no laboratório em 06/12).
+- Novidades da atualização: versão publicada sem mudança nas novidades (ex.: commit de teste) aparecia como um título vazio (&#34;## 0.9.0+build.141&#34;); agora fica de fora da lista.
+- Atualização pela base (teste de 06/12, build.135 → 136): a instalação funcionou, mas a tela parou em &#34;pronta para instalar&#34; e só mostrou o resultado depois do F5; clicar de novo em Atualizar dava &#34;dados inválidos&#34;. Causas e correções:
+  - entre o fim do download e o início da instalação o servidor passava por um instante &#34;parado&#34;, e a tela parava de acompanhar; agora vai direto do download para a instalação, e a tela continua acompanhando por 20 s depois de cada ação;
+  - mensagem clara quando o pacote já está sendo instalado (&#34;acompanhe nesta tela&#34;) ou já foi instalado;
+  - o pacote baixado mostrava as novidades do arquivo do pacote (histórico inteiro); agora mostra as do índice (só o que mudou);
+  - depois de reiniciar, a primeira consulta à base sai em 20 s (antes 2 min, e a tela mostrava &#34;Ainda não consultou&#34;).
+- Atualização automática: o servidor recusava o índice publicado (&#34;caminho de pacote inválido&#34;) porque o nome do pacote tem &#34;+&#34; (`0.9.0+build.136`), caractere que a conferência de nomes não aceitava; o teste automático usava um nome sem &#34;+&#34;. Agora o `bflex-release publish` grava os pacotes com &#34;_&#34; no lugar do &#34;+&#34; (e renomeia os já publicados), e o servidor aceita os dois. Visto no teste de 06/12 com a build.135.
 - Atualização pelo painel: durante a instalação, o painel mostrava o Atualizador como &#34;Não está rodando&#34;, porque ele parava de sinalizar enquanto trabalhava. O sinal de vida agora é independente.
 - Instalador: uma instalação em outra porta (ex.: teste na 8480) cria o atalho &#34;backupFlex (porta 8480)&#34; e não sobrescreve mais o atalho &#34;backupFlex&#34; da instalação principal.
 - &#34;Repositório ocupado&#34;: o texto não afirma mais que a trava &#34;era de uma tarefa em andamento&#34;. Quando a trava tem mais de 1 hora, o detalhe diz a idade dela (ex.: &#34;Essa trava tinha 7 dias&#34;) e que não pôde ser removida automaticamente. Antes, uma trava de 188 horas aparecia como se alguém estivesse usando o repositório.
@@ -112,6 +101,16 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 - O relatório e os alertas por e-mail eram perdidos quando o servidor de e-mail respondia com um erro temporário (ex.: &#34;451 queue file write error&#34;, visto em 27/11 e 30/11). Agora o envio é repetido depois de 1, 5 e 15 minutos. Recusas definitivas, como senha errada, não são repetidas.
 
 ### Melhorado
+- **Tela de login:** logo centralizado e sem o título &#34;Entrar&#34; (fica para leitores de tela); só os campos e o botão.
+- **`scripts\publicar-versao.ps1`:** publica uma versão na base de atualizações de uma vez: confere que não há nada sem commit, gera e testa os pacotes Windows e Linux, mostra a versão e **pede confirmação (S/N)**, assina o índice, faz o push da base e do código.
+- **Marca ProntoBackup aplicada (D-097, roadmap K1 a K5 e K7):**
+  - logo redesenhado em vetor (SVG) com as cores exatas da paleta, versões clara e escura (cada tema usa a sua, sem o &#34;cartão&#34; claro em volta), símbolo no menu recolhido, favicon e ícone dos atalhos (`backupflex.ico`) novos; Modo TV com o logo;
+  - fonte **Inter** embutida no painel (licença OFL, só latim e latim estendido, cerca de 130 KB; nada vem de CDN);
+  - nome do produto num ponto só do painel (`web/src/brand.tsx`);
+  - textos do painel, e-mails (assunto &#34;[ProntoBackup] …&#34;), relatório PDF, kit de recuperação, diagnóstico, mensagens de erro e duplo fator (&#34;ProntoBackup&#34; no aplicativo autenticador para quem ativar a partir de agora; quem já ativou continua vendo &#34;backupFlex&#34;, e o código vale igual) passam a dizer **ProntoBackup**; exemplos com dados da 2flex nos campos (e-mails, domínio do AD, pastas) viraram exemplos genéricos;
+  - serviços do Windows aparecem como **ProntoBackup** e **ProntoBackup Atualizador** (o `install-service.ps1 -Update` troca o nome de exibição das instalações existentes); atalhos &#34;ProntoBackup&#34; no lugar de &#34;backupFlex&#34; (os antigos da mesma porta são apagados);
+  - **não mudam, de propósito:** nomes internos dos serviços (`backupFlex`, `backupFlexUpdater`, `backupflex` no Linux), pastas de instalação e de dados, nome do executável, o nome e a descrição dos snapshots temporários nas VMs (é como o servidor reconhece os próprios snapshots) e o papel `backupFlex` já criado nos hosts ESXi. Trocá-los exige migração no instalador (fica para quando houver instalador novo, D-095).
+- Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem &#34;assinado pelo ProntoBackup&#34; (antes &#34;pela 2flex&#34;), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6).
 - Atividade: depois de uma queda resolvida, o aviso diz &#34;depois de N tentativas automáticas&#34; (antes falava em &#34;repetições do restic&#34;, o que não vale para a conexão com o ESXi). Na restauração de VM, a nova tentativa explica que os discos já concluídos são mantidos e só o disco interrompido é enviado de novo.
 - **Histórico do job igual ao Histórico geral:** a aba Histórico do job agora usa a mesma lista: filtros (período, situação, operação, busca), 5 linhas por página de início, situação só com ícone e legenda, e &#34;Ver detalhes&#34; abrindo o painel com o motivo completo. Antes era a tabela antiga, com o texto da situação e o motivo aberto na linha.
 - **Etapa que encontra o repositório em uso espera até 15 minutos** (antes, 2): retenção, liberação de espaço e verificação aguardam a outra tarefa terminar e rodam na mesma noite, em vez de ficar para o dia seguinte com aviso. Junto com a remoção das travas antigas, o aviso &#34;Repositório ocupado&#34; passa a aparecer só quando outra tarefa realmente segura o repositório por mais de 15 minutos.
@@ -181,4 +180,43 @@ article{background:#fff;border:1px solid #d5e2ee;border-radius:10px;padding:1rem
 - **Usuários, Situação e Duplo fator com ícones:** Situação: verde (ativo), chave amarela (senha temporária), cadeado vermelho (bloqueado, com a data no tooltip) e cinza (desativado). Duplo fator: escudo verde (ativado), escudo amarelo (pendente, obrigatório) e escudo cortado cinza (não ativado). Nome no tooltip, lido por leitores de tela, e legenda embaixo da tabela.
 - **Máquinas, janela &#34;VMs do host&#34;:** o ícone &#34;Ver VMs&#34; abre uma janela por cima da tela com o host clicado (versão, licença e conexão numa linha no topo; a impressão digital do certificado aparece ao passar o mouse) e uma aba para cada VM desse host, com o estado e &#34;atenção&#34; quando há algo a revisar. Clicar numa VM (ou usar as setas ← →) mostra o estado e o VMware Tools, os discos, os pontos de atenção e o botão &#34;Testar snapshot&#34;, com o resultado do teste logo abaixo. Esc ou ✕ fecham e devolvem o foco ao ícone; ↻ lê o host de novo sem perder a VM escolhida.
 - **Capacidade dos destinos** (antes &#34;Espaço em disco dos destinos&#34;, só na tela Repositórios; a Visão geral continua com a tabela compacta): um card por destino com o nível do servidor (Normal, Atenção, Alerta, Crítico) com ícone e o motivo (uso do volume ou previsão), &#34;% do volume em uso&#34;, barra com a cor pelo uso, Em uso / Disponível (em destaque) / Capacidade total, e a faixa com previsão de esgotamento (estimativa), crescimento médio com o gráfico dos dias medidos e a hora da última medição. A tela mostra à parte a hora em que consultou os dados. Destino sem medição, tipo sem suporte (S3/REST/SFTP), leitura que falhou (com os valores da última medição) e crescimento zero ou negativo têm mensagem própria; nada aparece como zero. &#34;Atualizar agora&#34; mantém os valores na tela e avisa se a medição falhar. Regras de nível, previsão e e-mail iguais, explicadas em &#34;Como funciona&#34; (com o e-mail ligado ou desligado para quem pode ver a configuração).</pre></article>
-<p class="meta">Índice gerado em 06/12/2026 09:26.</p></body></html>
+<article><h2>0.9.0+build.147</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 10:20 · 9.6 MB · <a href="pacotes/backupflex-0.9.0_build.147-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>bedf1d911cbeb307b5bd37aadfae40b7b3dc34c6d8796bf136221ea4649c9759</code></p><pre>## 0.9.0+build.147
+
+### Criado
+  - **Validado em 06/12** no serviço de teste (porta 8480) com o índice publicado em `prontobackup.github.io/atualizacoes`: 135 → 136, 136 → 141 e 141 → 142 baixadas e instaladas pela base; na última, a tela acompanhou sozinha do download ao &#34;Atualizado para 0.9.0+build.142&#34; (cerca de 40 s), sem F5.
+
+### Corrigido
+- Aba Atualização: o aviso &#34;O serviço ProntoBackup Atualizador não está rodando&#34; saía quebrado em colunas (visto no laboratório em 06/12).
+
+### Melhorado
+- **Tela de login:** logo centralizado e sem o título &#34;Entrar&#34; (fica para leitores de tela); só os campos e o botão.
+- **`scripts\publicar-versao.ps1`:** publica uma versão na base de atualizações de uma vez: confere que não há nada sem commit, gera e testa os pacotes Windows e Linux, mostra a versão e **pede confirmação (S/N)**, assina o índice, faz o push da base e do código.
+- **Marca ProntoBackup aplicada (D-097, roadmap K1 a K5 e K7):**
+  - logo redesenhado em vetor (SVG) com as cores exatas da paleta, versões clara e escura (cada tema usa a sua, sem o &#34;cartão&#34; claro em volta), símbolo no menu recolhido, favicon e ícone dos atalhos (`backupflex.ico`) novos; Modo TV com o logo;
+  - fonte **Inter** embutida no painel (licença OFL, só latim e latim estendido, cerca de 130 KB; nada vem de CDN);
+  - nome do produto num ponto só do painel (`web/src/brand.tsx`);
+  - textos do painel, e-mails (assunto &#34;[ProntoBackup] …&#34;), relatório PDF, kit de recuperação, diagnóstico, mensagens de erro e duplo fator (&#34;ProntoBackup&#34; no aplicativo autenticador para quem ativar a partir de agora; quem já ativou continua vendo &#34;backupFlex&#34;, e o código vale igual) passam a dizer **ProntoBackup**; exemplos com dados da 2flex nos campos (e-mails, domínio do AD, pastas) viraram exemplos genéricos;
+  - serviços do Windows aparecem como **ProntoBackup** e **ProntoBackup Atualizador** (o `install-service.ps1 -Update` troca o nome de exibição das instalações existentes); atalhos &#34;ProntoBackup&#34; no lugar de &#34;backupFlex&#34; (os antigos da mesma porta são apagados);
+  - **não mudam, de propósito:** nomes internos dos serviços (`backupFlex`, `backupFlexUpdater`, `backupflex` no Linux), pastas de instalação e de dados, nome do executável, o nome e a descrição dos snapshots temporários nas VMs (é como o servidor reconhece os próprios snapshots) e o papel `backupFlex` já criado nos hosts ESXi. Trocá-los exige migração no instalador (fica para quando houver instalador novo, D-095).</pre></article>
+<article><h2>0.9.0+build.142</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 09:26 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.142-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>af42aa29edfa1ced04e95506b4d78fc31882247255fc731163b18fd34e7c53d6</code></p><pre>## 0.9.0+build.142
+
+### Corrigido
+- Novidades da atualização: versão publicada sem mudança nas novidades (ex.: commit de teste) aparecia como um título vazio (&#34;## 0.9.0+build.141&#34;); agora fica de fora da lista.</pre></article>
+<article><h2>0.9.0+build.141</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 09:06 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.141-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>06a77f4000bbb13503c41f3a4f35d8ffc10f99a0eae64820eb56d1b62ddf5581</code></p><pre></pre></article>
+<article><h2>0.9.0+build.140</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:57 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.140-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>eb933cc916ad7527f96bcb59667b83c6e760925030fc8e0233d78d7d949ff6a5</code></p><pre>## 0.9.0+build.140
+
+### Corrigido
+- Atualização pela base (teste de 06/12, build.135 → 136): a instalação funcionou, mas a tela parou em &#34;pronta para instalar&#34; e só mostrou o resultado depois do F5; clicar de novo em Atualizar dava &#34;dados inválidos&#34;. Causas e correções:
+  - entre o fim do download e o início da instalação o servidor passava por um instante &#34;parado&#34;, e a tela parava de acompanhar; agora vai direto do download para a instalação, e a tela continua acompanhando por 20 s depois de cada ação;
+  - mensagem clara quando o pacote já está sendo instalado (&#34;acompanhe nesta tela&#34;) ou já foi instalado;
+  - o pacote baixado mostrava as novidades do arquivo do pacote (histórico inteiro); agora mostra as do índice (só o que mudou);
+  - depois de reiniciar, a primeira consulta à base sai em 20 s (antes 2 min, e a tela mostrava &#34;Ainda não consultou&#34;).
+- Atualização automática: o servidor recusava o índice publicado (&#34;caminho de pacote inválido&#34;) porque o nome do pacote tem &#34;+&#34; (`0.9.0+build.136`), caractere que a conferência de nomes não aceitava; o teste automático usava um nome sem &#34;+&#34;. Agora o `bflex-release publish` grava os pacotes com &#34;_&#34; no lugar do &#34;+&#34; (e renomeia os já publicados), e o servidor aceita os dois. Visto no teste de 06/12 com a build.135.
+
+### Melhorado
+- Atualização: os textos da tela, das mensagens de erro, do e-mail e da página de versões publicadas dizem &#34;assinado pelo ProntoBackup&#34; (antes &#34;pela 2flex&#34;), seguindo a marca (D-097). O restante do painel muda na aplicação da marca (K1 a K6).</pre></article>
+<article><h2>0.9.0+build.136</h2><p class="meta">windows/amd64 · publicado em 06/12/2026 08:32 · 9.5 MB · <a href="pacotes/backupflex-0.9.0_build.136-windows-amd64.bfpkg">baixar pacote</a><br>SHA-256: <code>cc6b5fd051c20488eebc3bf316a3777b472c3cc9b8443004f6c3af4bcd237c97</code></p><pre>## 0.9.0+build.136
+
+### Criado
+  - **Novidades por versão:** cada versão publicada leva só o que mudou desde a anterior publicada (o CHANGELOG acumula tudo em &#34;[Não publicado]&#34;); o painel mostra as novidades de todas as versões que o servidor ainda não tem, da mais nova para a mais antiga. Visto na primeira publicação (06/12): a build.134 saiu com o histórico inteiro.</pre></article>
+<p class="meta">Índice gerado em 06/12/2026 10:23.</p></body></html>
